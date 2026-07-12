@@ -2,7 +2,7 @@
 
 Technical Art ServerのDiscord招待ページへ転送するGitHub Pagesサイトです。
 
-SNS本文にDiscord招待URLを直接掲載せず、単純な直接収集を減らすための軽い緩衝材として使用します。PublicリポジトリとGitHub Pagesから招待URLを確認できるため、招待URLを隠す仕組みやBot対策としては扱いません。
+SNS本文に含まれる `discord.gg/...` をスクレイピングで直接収集するスパムBotへの軽い対策として、GitHub Pagesを経由します（ただし、PublicリポジトリとGitHub Pagesから招待URLを確認できるため、本格的なBot対策や招待URLを隠す仕組みではないです）
 
 ## 招待リンクの更新
 
